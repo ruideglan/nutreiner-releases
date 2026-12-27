@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
+  "versionCode": 59,
   "versionName": "1.0.58",
-  "apkUrl": "https://raw.githubusercontent.com/ruideglan/nutreiner-releases/main/app-debug.apk",
-  "publishedAt": "2026-12-11T12:05:09Z",
-  "notes": "Correcao de seguranca e otimizacao DEX (R8 ativado) para conformidade Google Play 2027",
+  "apkUrl": "https://raw.githubusercontent.com/ruideglan/nutreiner-releases/main/nutreiner.apk",
+  "publishedAt": "2026-12-27T14:30:00Z",
+  "notes": "Melhorias de UX/UI com animações (Motion): hero da Landing, carrossel de funcionalidades, cards de planos, formulário de Login e mensagens de feedback. Build release assinado para OTA.",
   "forceUpdate": false
 }
