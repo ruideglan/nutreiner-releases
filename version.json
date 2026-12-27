@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "1.0.58",
+  "versionCode": 60,
+  "versionName": "1.0.59",
   "apkUrl": "https://raw.githubusercontent.com/ruideglan/nutreiner-releases/main/nutreiner.apk",
-  "publishedAt": "2026-12-27T16:30:00Z",
-  "notes": "Notificações de refeição: lembrete diário de refeição com horário, mensagem e teste (além do já existente lembrete de treino). Sidebar: botão \"Atualizar App\" no final para verificar atualizações OTA. Melhorias de estabilidade e desempenho.",
+  "publishedAt": "2026-12-27T17:00:00Z",
+  "notes": "Nova versão 1.0.59 (build 60): notificações de refeição com lembrete diário (horário, mensagem e teste), botão \"Atualizar App\" na sidebar para verificar atualizações OTA, correções de estabilidade e desempenho.",
   "forceUpdate": false
 }
