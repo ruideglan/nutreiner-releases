@@ -2,7 +2,7 @@
   "versionCode": 59,
   "versionName": "1.0.58",
   "apkUrl": "https://raw.githubusercontent.com/ruideglan/nutreiner-releases/main/nutreiner.apk",
-  "publishedAt": "2026-12-27T14:30:00Z",
-  "notes": "Melhorias de UX/UI com animações (Motion): hero da Landing, carrossel de funcionalidades, cards de planos, formulário de Login e mensagens de feedback. Build release assinado para OTA.",
+  "publishedAt": "2026-12-27T16:30:00Z",
+  "notes": "Notificações de refeição: lembrete diário de refeição com horário, mensagem e teste (além do já existente lembrete de treino). Sidebar: botão \"Atualizar App\" no final para verificar atualizações OTA. Melhorias de estabilidade e desempenho.",
   "forceUpdate": false
 }
