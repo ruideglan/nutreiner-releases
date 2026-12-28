@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "1.0.61",
+  "versionCode": 63,
+  "versionName": "1.0.62",
   "apkUrl": "https://raw.githubusercontent.com/ruideglan/nutreiner-releases/main/nutreiner.apk",
-  "publishedAt": "2026-12-28T00:50:00Z",
-  "notes": "Correção crítica na atualização OTA: APK release volta a incluir a permissão REQUEST_INSTALL_PACKAGES (mantida fora do AAB da Google Play), proteção contra fechamento ao abrir permissões/instalador e correção das regras ProGuard.",
+  "publishedAt": "2026-12-28T01:58:00Z",
+  "notes": "Redesign real de UX/UI nos menus e no Perfil: Sidebar agrupada com acordeões animados e seletor de tema segmentado, MobileNavBar estilo dock flutuante com pill deslizante, TopNavBar limpa e tela de Perfil em abas focadas com listas agrupadas estilo app nativo.",
   "forceUpdate": false
 }
