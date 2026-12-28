@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "1.0.60",
+  "versionCode": 62,
+  "versionName": "1.0.61",
   "apkUrl": "https://raw.githubusercontent.com/ruideglan/nutreiner-releases/main/nutreiner.apk",
-  "publishedAt": "2026-12-27T23:33:00Z",
-  "notes": "Nova versão 1.0.60 (build 61): página de Perfil reorganizada por categorias (nova seção Alertas & Preferências), navegação mobile mais limpa com barra de abas animada, toggles com efeito mola, espaçamentos padronizados, correção de contraste do lembrete de refeição no modo escuro e animações suaves com Motion.",
+  "publishedAt": "2026-12-28T00:50:00Z",
+  "notes": "Correção crítica na atualização OTA: APK release volta a incluir a permissão REQUEST_INSTALL_PACKAGES (mantida fora do AAB da Google Play), proteção contra fechamento ao abrir permissões/instalador e correção das regras ProGuard.",
   "forceUpdate": false
 }
